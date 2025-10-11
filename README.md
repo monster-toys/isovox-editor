@@ -68,7 +68,54 @@ Import textured 3D models from your favorite software and convert them into full
 
 ## Screenshots
 
-Coming soon...
+### Proofs of concept
+
+<table>
+  <tr>
+    <th>
+      <a href="screenshots/poc/godot.png">
+        <img src="screenshots/poc/godot.png" alt="Godot" width="160">
+      </a>  
+    </th>
+    <th>
+      <a href="screenshots/poc/cpp_sdl3-gpu_dear-imgui.png">
+        <img src="screenshots/poc/cpp_sdl3-gpu_dear-imgui.png" alt="C++, SDL3 GPU, Dear ImGui" width="160">
+      </a>
+    </th>
+    <th>
+      <a href="screenshots/poc/cpp_sdl3-gpu_dear-imgui.png">
+        <img src="screenshots/poc/cpp_sdl3-gpu_dear-imgui.png" alt="Python, wgpu-py, PySide6" width="160">
+      </a>
+    </th>
+    <th>
+      <a href="screenshots/poc/cpp_qrhi_qt.png">
+        <img src="screenshots/poc/cpp_qrhi_qt.png" alt="C++, QRhi, Qt" width="160">
+      </a>
+    </th>
+    <th>
+      <a href="screenshots/poc/cpp_wgpu-native_qt.png">
+        <img src="screenshots/poc/cpp_wgpu-native_qt.png" alt="C++, wgpu-native, Qt" width="160">
+      </a>
+    </th>
+  </tr>
+  <tr>
+    <td>
+      <p align="left"><sup><i>Godot</i></sup></p>
+    </td>
+    <td>
+      <p align="left"><sup><i>C++, SDL3 GPU, Dear ImGui</i></sup></p>
+    </td>
+    <td>
+      <p align="left"><sup><i>Python, wgpu-py, PySide6</i></sup></p>
+    </td>
+    <td>
+      <p align="left"><sup><i>C++, QRhi, Qt</i></sup></p>
+    </td>
+    <td>
+       <p align="left"><sup><i>C++, wgpu-native, Qt</i></sup></p>
+    </td>
+  </tr>
+</table>
 
 ## License
 
