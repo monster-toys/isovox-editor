@@ -4,7 +4,7 @@
 
 ## Project Status
 
-**v0.1.0 - Early development**: No binaries, installer, or usable editor yet.
+**v0.6.0-alpha - Early development**: No binaries, installer, or usable editor yet.
 
 ## Core Concepts / Planned Features
 
@@ -39,18 +39,32 @@ Import textured 3D models from your favorite software and convert them into full
 
 ## Roadmap
 
-(subject to change)
+*(subject to change)*  
 
-[&nbsp;&nbsp;&nbsp;] Initial Setup (v0.1.0)  
-[&nbsp;&nbsp;&nbsp;] 2D workspace (v0.1.1)  
-[&nbsp;&nbsp;&nbsp;] Isometric projection (v0.1.2)  
-[&nbsp;&nbsp;&nbsp;] 3D workspace (v0.1.3)  
-[&nbsp;&nbsp;&nbsp;] Brush system 2D (v0.1.4)  
-[&nbsp;&nbsp;&nbsp;] Brush system Isometric (v0.1.5)  
-[&nbsp;&nbsp;&nbsp;] Brush system 3D (v0.1.6)  
-[&nbsp;&nbsp;&nbsp;] Model import & conversion (v0.1.7)  
-[&nbsp;&nbsp;&nbsp;] Save & export (v0.1.8)  
-[&nbsp;&nbsp;&nbsp;] Alpha Release (v0.2.0)
+### Tech stack evaluation (PoC stage)
+
+[✓] Godot engine (v0.1.0-poc1)  
+[✓] C++, SDL3, Dear ImGui (0.2.0-poc2)  
+[✓] Python, wgpu-py, PySide6 (0.3.0-poc3)  
+[✓] C++, QT-RHI, QT (v0.4.0-poc4)  
+[✓] C++. wgpu-native, QT (v0.5.2-poc5) --> (v0.6.0-alpha)  
+
+### Alpha stage
+
+[✓] Initial Setup (v0.6.0-alpha)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[✓] QT-Project (v0.5.0-poc5+pre-alpha)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[✓] WGPU-Integration (v0.5.1-poc5+pre-alpha)  
+[&nbsp;&nbsp;&nbsp;] 2D workspace (v0.7.0-alpha)  
+[&nbsp;&nbsp;&nbsp;] Isometric projection (v0.8.0-alpha)  
+[&nbsp;&nbsp;&nbsp;] 3D workspace (v0.9.0-alpha)  
+[&nbsp;&nbsp;&nbsp;] Brush system 2D (v0.10.0-alpha)  
+[&nbsp;&nbsp;&nbsp;] Brush system Isometric (v0.11.0-alpha)  
+[&nbsp;&nbsp;&nbsp;] Brush system 3D (v0.12.0-alpha)  
+[&nbsp;&nbsp;&nbsp;] Model import & conversion (v0.13.0-alpha)  
+[&nbsp;&nbsp;&nbsp;] Save & export (v0.14.0-alpha)  
+[&nbsp;&nbsp;&nbsp;] Polish (v0.15.0-alpha) --> (v0.16.0-beta)  
+
+### Beta Release  
 
 ## Screenshots
 
