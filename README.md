@@ -47,22 +47,24 @@ Import textured 3D models from your favorite software and convert them into full
 [✓] C++, SDL3, Dear ImGui (0.2.0-poc2)  
 [✓] Python, wgpu-py, PySide6 (0.3.0-poc3)  
 [✓] C++, QT-RHI, QT (v0.4.0-poc4)  
-[✓] C++. wgpu-native, QT (v0.5.2-poc5) --> (v0.6.0-alpha)  
+[✓] C++. wgpu-native, QT (v0.5.2-poc5)  
+[&nbsp;&nbsp;&nbsp;] Python, wgpu-py, imgui_bundle (v0.6.0-poc6)
 
 ### Alpha stage
 
-[✓] Initial Setup (v0.6.0-alpha)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[✓] QT-Project (v0.5.0-poc5+pre-alpha)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[✓] WGPU-Integration (v0.5.1-poc5+pre-alpha)  
-[&nbsp;&nbsp;&nbsp;] 2D workspace (v0.7.0-alpha)  
-[&nbsp;&nbsp;&nbsp;] Isometric projection (v0.8.0-alpha)  
-[&nbsp;&nbsp;&nbsp;] 3D workspace (v0.9.0-alpha)  
-[&nbsp;&nbsp;&nbsp;] Brush system 2D (v0.10.0-alpha)  
-[&nbsp;&nbsp;&nbsp;] Brush system Isometric (v0.11.0-alpha)  
-[&nbsp;&nbsp;&nbsp;] Brush system 3D (v0.12.0-alpha)  
-[&nbsp;&nbsp;&nbsp;] Model import & conversion (v0.13.0-alpha)  
-[&nbsp;&nbsp;&nbsp;] Save & export (v0.14.0-alpha)  
-[&nbsp;&nbsp;&nbsp;] Polish (v0.15.0-alpha) --> (v0.16.0-beta)  
+[✓] Initial Setup (v0.7.0-alpha)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[✓] Python-Project setup (v0.6.0-poc5+pre-alpha)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[&nbsp;&nbsp;&nbsp;] imgui_bundle (v0.6.1-poc5+pre-alpha)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[&nbsp;&nbsp;&nbsp;] WGPU-Integration (v0.6.2-poc5+pre-alpha)  
+[&nbsp;&nbsp;&nbsp;] 2D workspace (v0.8.0-alpha)  
+[&nbsp;&nbsp;&nbsp;] Isometric projection (v0.9.0-alpha)  
+[&nbsp;&nbsp;&nbsp;] 3D workspace (v0.10.0-alpha)  
+[&nbsp;&nbsp;&nbsp;] Brush system 2D (v0.11.0-alpha)  
+[&nbsp;&nbsp;&nbsp;] Brush system Isometric (v0.12.0-alpha)  
+[&nbsp;&nbsp;&nbsp;] Brush system 3D (v0.13.0-alpha)  
+[&nbsp;&nbsp;&nbsp;] Model import & conversion (v0.14.0-alpha)  
+[&nbsp;&nbsp;&nbsp;] Save & export (v0.15.0-alpha)  
+[&nbsp;&nbsp;&nbsp;] Polish (v0.16.0-alpha) --> (v0.17.0-beta)  
 
 ### Beta Release  
 
