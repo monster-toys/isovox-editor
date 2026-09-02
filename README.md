@@ -54,7 +54,7 @@ Import textured 3D models from your favorite software and convert them into full
 
 [✓] Initial Setup (v0.7.0-alpha)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[✓] Python-Project setup (v0.6.0-poc5+pre-alpha)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[&nbsp;&nbsp;&nbsp;] imgui_bundle (v0.6.1-poc5+pre-alpha)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[✓] imgui_bundle setup (v0.6.1-poc5+pre-alpha)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[&nbsp;&nbsp;&nbsp;] WGPU-Integration (v0.6.2-poc5+pre-alpha)  
 [&nbsp;&nbsp;&nbsp;] 2D workspace (v0.8.0-alpha)  
 [&nbsp;&nbsp;&nbsp;] Isometric projection (v0.9.0-alpha)  
