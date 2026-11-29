@@ -49,7 +49,7 @@ Import textured 3D models from your favorite software and convert them into full
 - [x] Python, wgpu-py, PySide6 (v0.3.0-poc3)  
 - [x] C++, QRhi, Qt (v0.4.0-poc4)  
 - [x] C++, wgpu-native, Qt (v0.5.0-poc5)  
-- [x] **Python, wgpu-py, Dear ImGui Bundle (v0.6.2-poc6) - final decision**  
+- [x] **Python, wgpu-py, Dear ImGui Bundle (v0.6.2-poc6+pre-alpha) - final decision**  
 
 ### Alpha stage
 
